@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Cadastro</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            position: relative;
+            height: 5000px;
+            font-family: Arial, sans-serif;
+            background-color: #eaeaea;
+        }
+        
+        .texto-equipe {
+            position: absolute;
+            width: 946px;
+            height: 76px;
+            top: 100px;
+            left: 283px;
+            color: #3682F3;
+            font-size: 48px;
+            font-weight: bold;
+            line-height: 76px;
+            text-align: center;
+        }
+
+        .formulario { 
+            position: absolute;
+            width: 946px;
+            height: 76px;   
+            left: 283px;
+            top: 150px;
+            opacity: 1;
+            color: #9D9EA0; 
+            font-family: Arial, sans-serif;
+            font-size: 24px;
+            line-height: 76px;
+            text-align: center;
+        }
+
+        .form-container {
+            position: absolute;
+            width: 946px;
+            top: 200px;
+            left: 283px;
+        }
+
+        .form-input {
+            width: 946px;
+            height: 46px;
+            margin-bottom: 15px;
+            border-radius: 100px;
+            border: 1px solid #E0E0E0;
+            padding: 0 25px;
+            font-size: 16px;
+            box-sizing: border-box;
+            background-color: #F8F8F8;
+            color: #333333;
+        }
+
+        .carta-apresentacao {
+            width: 946px;
+            height: 172px;
+            border-radius: 20px;
+            border: 1px solid #E0E0E0;
+            padding: 20px;
+            font-size: 16px;
+            box-sizing: border-box;
+            background-color: #F8F8F8;
+            resize: none;
+            font-family: Arial, sans-serif;
+            margin-bottom: 15px;
+        }
+
+        .carta-apresentacao:focus,
+        .form-input:focus {
+            outline: none;
+            border-color: #3682F3;
+            background-color: #FFFFFF;
+        }
+
+        .submit-btn {
+            width: 946px;
+            height: 46px;
+            border-radius: 100px;
+            background-color: #3682F3;
+            color: white;
+            border: none;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .submit-btn:hover {
+            background-color: #2a6bd3;
+        }
+
+        .form-input::placeholder,
+        .carta-apresentacao::placeholder {
+            color: #BDBDBD;
+        }
+
+        .politica-privacidade {
+            position: absolute;
+            top: 800px;
+            left: 283px;
+            width: 946px; 
+            text-align: center; 
+            color: #9D9EA0; 
+            font-size: 16px;
+            font-family: Arial, sans-serif;
+        }
+
+        .politica-privacidade a {
+            color: #3682F3;
+            text-decoration: none;
+        }
+
+        .pdf-nota {
+            color: #9D9EA0;
+            font-size: 10px;
+            font-family: Arial, sans-serif;
+            text-align: right;
+            margin-top: -15px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="texto-equipe">Quer fazer parte da equipe?</div>
+    <div class="formulario">Preencha o formulário e boa sorte!</div>
+    
+    <div class="form-container">
+        <form>
+            <input type="text" class="form-input" placeholder="Nome Completo" required>
+            <input type="tel" class="form-input" placeholder="WhatsApp" required>
+            <input type="email" class="form-input" placeholder="E-mail" required>
+            <input type="text" class="form-input" placeholder="Cargo Pretendido" required>
+            
+            <!-- Carta de apresentação antes do currículo -->
+            <textarea class="carta-apresentacao" placeholder="Mensagem adicional ou carta de apresentação"></textarea>
+            
+            <input type="file" class="form-input" id="curriculo" accept=".pdf">
+            <div class="pdf-nota">Somente arquivo .pdf é suportado.</div>
+            
+            <button type="submit" class="submit-btn">ENVIAR CADASTRO</button>
+        </form>
+    </div>
+
+    <div class="politica-privacidade">
+       Ao enviar você concorda com nossa politica de Privacidade
+        para saber mais envie um e-mail para <br>
+        <a href="mailto:privacidade@empresa.com">privacidade@empresa.com</a>.
+    </div>
+</body>
+</html>
